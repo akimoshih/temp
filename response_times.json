@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
  "sample_size": 264,
  "excluded_low_confidence": 69,
@@ -137,8 +137,8 @@
   },
   {
    "thread_id": "1a166bd3c77aec2e",
-   "case": "INNISFREE × YY（AnyMind 回傳腳本 feedback 與廣告主邀約，待確認）",
-   "inbound_at": "2026-11-25T10:13:57Z"
+   "case": "INNISFREE × YY（AnyMind 回傳腳本 feedback，請下週提供稿件並確認產品畫面）",
+   "inbound_at": "2026-11-27T12:26:07Z"
   },
   {
    "thread_id": "1a2086eae4337683",
