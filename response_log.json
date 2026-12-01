@@ -2664,6 +2664,54 @@
       "inbound_at": "2026-11-27T04:46:00Z",
       "replied_at": "2026-11-27T09:00:39Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a22a8214eddb92e",
+      "responder": "oliver",
+      "case": "小林眼鏡 × 進擊的巨人聯名 × YY（報價 $65,000）",
+      "inbound_at": "2026-11-26T15:36:00Z",
+      "replied_at": "2026-11-30T03:31:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a22a8460fa9bc4e",
+      "responder": "oliver",
+      "case": "ENSTUDIO 棚拍寫真互惠 × YY（婉拒）",
+      "inbound_at": "2026-11-26T09:38:00Z",
+      "replied_at": "2026-11-30T03:33:31Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2086eae4337683",
+      "responder": "jasmine",
+      "case": "白蘭氏養蔘元氣凍 × Leo（報價 Reels＋Story $90,000）",
+      "inbound_at": "2026-11-27T05:34:00Z",
+      "replied_at": "2026-11-27T12:26:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2086eae4337683",
+      "responder": "jasmine",
+      "case": "白蘭氏養蔘元氣凍 × Leo（確認再製投廣報價含投放費）",
+      "inbound_at": "2026-11-30T11:48:25Z",
+      "replied_at": "2026-11-30T11:59:30Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung Odyssey G5 × 梅伯（回覆用印與時程）",
+      "inbound_at": "2026-11-30T04:02:05Z",
+      "replied_at": "2026-11-30T07:44:11Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1a66d57136b9ec",
+      "responder": "oliver",
+      "case": "EOG 無味艙 × Andrew（Meta 雙平台授權報價）",
+      "inbound_at": "2026-11-27T07:29:41Z",
+      "replied_at": "2026-11-30T07:59:10Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2773,19 +2821,14 @@
       "inbound_at": "2026-11-27T12:26:07Z"
     },
     {
-      "thread_id": "1a2086eae4337683",
-      "case": "白蘭氏養蔘元氣凍 × Leo（已有草稿 T2026-0073 未寄）",
-      "inbound_at": "2026-11-27T02:33:58Z"
+      "thread_id": "1a0d28f66f2bb6e1",
+      "case": "Panasonic 空清機 × Andrew（品牌腳本回饋，12/02 前需交腳本調整）",
+      "inbound_at": "2026-11-30T09:55:47Z"
     },
     {
-      "thread_id": "1a1a66d57136b9ec",
-      "case": "EOG 無味艙 × Andrew（已有草稿 T2026-0074 未寄）",
-      "inbound_at": "2026-11-27T07:29:41Z"
-    },
-    {
-      "thread_id": "1a21483155893d77",
-      "case": "Rachel Wine × Leo（已報價 $80,000，對方寄出試用品待回覆）",
-      "inbound_at": "2026-11-27T01:50:13Z"
+      "thread_id": "19ff86ca3d75a293",
+      "case": "Disney+ 聯盟式 × YY（Impact NT$47,250 撥款未入帳，WPP 開 ticket 中）",
+      "inbound_at": "2026-11-30T10:12:10Z"
     }
   ]
 }

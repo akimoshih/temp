@@ -1,38 +1,38 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 264,
+ "sample_size": 270,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 74,
+   "n": 76,
    "median_min": 345.5,
-   "mean_min": 1573.1,
-   "p90_min": 4866.7,
-   "work_median_min": 329.3,
-   "work_mean_min": 545.5,
-   "within_4h_pct": 37.8,
+   "mean_min": 1537.2,
+   "p90_min": 4841.9,
+   "work_median_min": 324.9,
+   "work_mean_min": 535.4,
+   "within_4h_pct": 38.2,
    "fastest_min": 5.0,
    "slowest_min": 10983.0
   },
   "oliver": {
-   "n": 190,
-   "median_min": 1453.3,
-   "mean_min": 2523.2,
-   "p90_min": 6850.6,
-   "work_median_min": 595.9,
-   "work_mean_min": 867.5,
+   "n": 194,
+   "median_min": 1469.8,
+   "mean_min": 2548.5,
+   "p90_min": 6682.4,
+   "work_median_min": 599.0,
+   "work_mean_min": 862.1,
    "within_4h_pct": 21.1,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 264,
+  "n": 270,
   "median_min": 1319.1,
-  "mean_min": 2256.9,
+  "mean_min": 2263.8,
   "work_median_min": 497.1,
-  "within_4h_pct": 25.8
+  "within_4h_pct": 25.9
  },
  "pending": [
   {
@@ -141,19 +141,14 @@
    "inbound_at": "2026-11-27T12:26:07Z"
   },
   {
-   "thread_id": "1a2086eae4337683",
-   "case": "白蘭氏養蔘元氣凍 × Leo（已有草稿 T2026-0073 未寄）",
-   "inbound_at": "2026-11-27T02:33:58Z"
+   "thread_id": "1a0d28f66f2bb6e1",
+   "case": "Panasonic 空清機 × Andrew（品牌腳本回饋，12/02 前需交腳本調整）",
+   "inbound_at": "2026-11-30T09:55:47Z"
   },
   {
-   "thread_id": "1a1a66d57136b9ec",
-   "case": "EOG 無味艙 × Andrew（已有草稿 T2026-0074 未寄）",
-   "inbound_at": "2026-11-27T07:29:41Z"
-  },
-  {
-   "thread_id": "1a21483155893d77",
-   "case": "Rachel Wine × Leo（已報價 $80,000，對方寄出試用品待回覆）",
-   "inbound_at": "2026-11-27T01:50:13Z"
+   "thread_id": "19ff86ca3d75a293",
+   "case": "Disney+ 聯盟式 × YY（Impact NT$47,250 撥款未入帳，WPP 開 ticket 中）",
+   "inbound_at": "2026-11-30T10:12:10Z"
   }
  ]
 }
