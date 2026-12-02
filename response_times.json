@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 270,
+ "sample_size": 274,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 76,
-   "median_min": 345.5,
-   "mean_min": 1537.2,
-   "p90_min": 4841.9,
-   "work_median_min": 324.9,
-   "work_mean_min": 535.4,
-   "within_4h_pct": 38.2,
+   "n": 77,
+   "median_min": 352.1,
+   "mean_min": 1538.5,
+   "p90_min": 4829.4,
+   "work_median_min": 326.0,
+   "work_mean_min": 538.8,
+   "within_4h_pct": 37.7,
    "fastest_min": 5.0,
    "slowest_min": 10983.0
   },
   "oliver": {
-   "n": 194,
-   "median_min": 1469.8,
-   "mean_min": 2548.5,
-   "p90_min": 6682.4,
-   "work_median_min": 599.0,
-   "work_mean_min": 862.1,
-   "within_4h_pct": 21.1,
+   "n": 197,
+   "median_min": 1468.5,
+   "mean_min": 2524.9,
+   "p90_min": 6522.7,
+   "work_median_min": 598.1,
+   "work_mean_min": 855.7,
+   "within_4h_pct": 21.3,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 270,
+  "n": 274,
   "median_min": 1319.1,
-  "mean_min": 2263.8,
+  "mean_min": 2247.7,
   "work_median_min": 497.1,
   "within_4h_pct": 25.9
  },
@@ -126,19 +126,9 @@
    "inbound_at": "2026-11-19T09:22:43Z"
   },
   {
-   "thread_id": "1a181521a7cab56e",
-   "case": "Suntory VARON × Leo（DAC 請補社群貼文文案）",
-   "inbound_at": "2026-11-23T10:47:04Z"
-  },
-  {
    "thread_id": "1a1c4817a274c0e2",
    "case": "Uber Eats 2026 金U獎 × Leo＋Rio（對方 11/24 確認成案 $180,000，草稿 T2026-0070 未寄）",
    "inbound_at": "2026-11-24T03:21:27Z"
-  },
-  {
-   "thread_id": "1a166bd3c77aec2e",
-   "case": "INNISFREE × YY（AnyMind 回傳腳本 feedback，請下週提供稿件並確認產品畫面）",
-   "inbound_at": "2026-11-27T12:26:07Z"
   },
   {
    "thread_id": "1a0d28f66f2bb6e1",
@@ -149,6 +139,16 @@
    "thread_id": "19ff86ca3d75a293",
    "case": "Disney+ 聯盟式 × YY（Impact NT$47,250 撥款未入帳，WPP 開 ticket 中）",
    "inbound_at": "2026-11-30T10:12:10Z"
+  },
+  {
+   "thread_id": "1a181521a7cab56e",
+   "case": "Suntory VARON × Leo（B Copy 字卡品名需修正後回傳）",
+   "inbound_at": "2026-12-01T10:31:16Z"
+  },
+  {
+   "thread_id": "1a216a939165992b",
+   "case": "Häagen-Dazs × Andrew＋Rio（客戶要求產品於前 20 秒帶出，腳本 12/03 交付）",
+   "inbound_at": "2026-12-01T06:43:28Z"
   }
  ]
 }

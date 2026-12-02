@@ -2712,6 +2712,38 @@
       "inbound_at": "2026-11-27T07:29:41Z",
       "replied_at": "2026-11-30T07:59:10Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a23076cbad7e3f5",
+      "responder": "oliver",
+      "case": "NIKE 機能服新品 × 梅伯（報價 Reels $55,000 等）",
+      "inbound_at": "2026-11-30T05:43:00Z",
+      "replied_at": "2026-12-01T07:16:24Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a230d67cb704a40",
+      "responder": "jasmine",
+      "case": "NIKE 機能服新品 × Leo（整包報價 $120,000）",
+      "inbound_at": "2026-11-30T05:43:00Z",
+      "replied_at": "2026-12-01T09:01:20Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2305121800fb11",
+      "responder": "oliver",
+      "case": "巧口奶昔 2.0 團購 × 梅伯（婉拒）",
+      "inbound_at": "2026-11-30T09:41:00Z",
+      "replied_at": "2026-12-01T06:35:15Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a166bd3c77aec2e",
+      "responder": "oliver",
+      "case": "INNISFREE × YY（提供影片與文案送審）",
+      "inbound_at": "2026-12-01T03:28:41Z",
+      "replied_at": "2026-12-01T07:00:42Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2806,19 +2838,9 @@
       "inbound_at": "2026-11-19T09:22:43Z"
     },
     {
-      "thread_id": "1a181521a7cab56e",
-      "case": "Suntory VARON × Leo（DAC 請補社群貼文文案）",
-      "inbound_at": "2026-11-23T10:47:04Z"
-    },
-    {
       "thread_id": "1a1c4817a274c0e2",
       "case": "Uber Eats 2026 金U獎 × Leo＋Rio（對方 11/24 確認成案 $180,000，草稿 T2026-0070 未寄）",
       "inbound_at": "2026-11-24T03:21:27Z"
-    },
-    {
-      "thread_id": "1a166bd3c77aec2e",
-      "case": "INNISFREE × YY（AnyMind 回傳腳本 feedback，請下週提供稿件並確認產品畫面）",
-      "inbound_at": "2026-11-27T12:26:07Z"
     },
     {
       "thread_id": "1a0d28f66f2bb6e1",
@@ -2829,6 +2851,16 @@
       "thread_id": "19ff86ca3d75a293",
       "case": "Disney+ 聯盟式 × YY（Impact NT$47,250 撥款未入帳，WPP 開 ticket 中）",
       "inbound_at": "2026-11-30T10:12:10Z"
+    },
+    {
+      "thread_id": "1a181521a7cab56e",
+      "case": "Suntory VARON × Leo（B Copy 字卡品名需修正後回傳）",
+      "inbound_at": "2026-12-01T10:31:16Z"
+    },
+    {
+      "thread_id": "1a216a939165992b",
+      "case": "Häagen-Dazs × Andrew＋Rio（客戶要求產品於前 20 秒帶出，腳本 12/03 交付）",
+      "inbound_at": "2026-12-01T06:43:28Z"
     }
   ]
 }
