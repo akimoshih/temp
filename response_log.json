@@ -2744,6 +2744,70 @@
       "inbound_at": "2026-12-01T03:28:41Z",
       "replied_at": "2026-12-01T07:00:42Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung Odyssey G5 × 梅伯（螢幕送達時間與拍攝安排）",
+      "inbound_at": "2026-12-02T06:21:59Z",
+      "replied_at": "2026-12-02T06:52:11Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung Odyssey G5 × 梅伯（品牌確認腳本、拍攝注意事項）",
+      "inbound_at": "2026-12-02T07:42:42Z",
+      "replied_at": "2026-12-02T09:20:05Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung Odyssey G5 × 梅伯（拍攝細節往返）",
+      "inbound_at": "2026-12-02T09:27:49Z",
+      "replied_at": "2026-12-02T09:50:50Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a166bd3c77aec2e",
+      "responder": "oliver",
+      "case": "INNISFREE × YY（稿件字卡 feedback 回覆）",
+      "inbound_at": "2026-12-02T06:53:23Z",
+      "replied_at": "2026-12-02T09:04:22Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a181521a7cab56e",
+      "responder": "jasmine",
+      "case": "Suntory VARON × Leo（上線時間與 Meta 廣告主／品牌握手）",
+      "inbound_at": "2026-12-02T08:29:28Z",
+      "replied_at": "2026-12-02T09:18:34Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a181521a7cab56e",
+      "responder": "jasmine",
+      "case": "Suntory VARON × Leo（影片確認、再製素材檔案需求）",
+      "inbound_at": "2026-12-02T10:25:17Z",
+      "replied_at": "2026-12-02T11:50:18Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a234e7891b97bb4",
+      "responder": "oliver",
+      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（合作確認細節）",
+      "inbound_at": "2026-12-02T03:58:32Z",
+      "replied_at": "2026-12-02T06:33:59Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a216a939165992b",
+      "responder": "oliver",
+      "case": "Häagen-Dazs × Andrew＋Rio（門市拍攝與產品露出確認）",
+      "inbound_at": "2026-12-01T06:43:28Z",
+      "replied_at": "2026-12-02T10:28:44Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2853,14 +2917,9 @@
       "inbound_at": "2026-11-30T10:12:10Z"
     },
     {
-      "thread_id": "1a181521a7cab56e",
-      "case": "Suntory VARON × Leo（B Copy 字卡品名需修正後回傳）",
-      "inbound_at": "2026-12-01T10:31:16Z"
-    },
-    {
-      "thread_id": "1a216a939165992b",
-      "case": "Häagen-Dazs × Andrew＋Rio（客戶要求產品於前 20 秒帶出，腳本 12/03 交付）",
-      "inbound_at": "2026-12-01T06:43:28Z"
+      "thread_id": "1a234e7891b97bb4",
+      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（對方確認合作細節，待我方提供委刊單）",
+      "inbound_at": "2026-12-02T06:50:48Z"
     }
   ]
 }
