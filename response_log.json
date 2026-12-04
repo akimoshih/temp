@@ -2808,6 +2808,46 @@
       "inbound_at": "2026-12-01T06:43:28Z",
       "replied_at": "2026-12-02T10:28:44Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a181521a7cab56e",
+      "responder": "jasmine",
+      "case": "Suntory VARON × Leo（BGM 版權確認與再製素材）",
+      "inbound_at": "2026-12-03T05:45:41Z",
+      "replied_at": "2026-12-03T09:53:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a166bd3c77aec2e",
+      "responder": "oliver",
+      "case": "INNISFREE × YY（影片確認、安排上線）",
+      "inbound_at": "2026-12-03T09:45:55Z",
+      "replied_at": "2026-12-03T10:35:13Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a166bd3c77aec2e",
+      "responder": "oliver",
+      "case": "INNISFREE × YY（投廣影片確認與上線時間）",
+      "inbound_at": "2026-12-03T10:46:47Z",
+      "replied_at": "2026-12-03T11:57:46Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a23b9d3ae8baa0e",
+      "responder": "jasmine",
+      "case": "Johnnie Walker 活動出席邀約 × Roy（婉拒）",
+      "inbound_at": "2026-12-02T08:28:00Z",
+      "replied_at": "2026-12-03T11:14:36Z",
+      "confident": true
+    },
+    {
+      "thread_id": "19ff86ca3d75a293",
+      "responder": "oliver",
+      "case": "Disney+ 聯盟式 × YY（Impact 回覆與出款通知）",
+      "inbound_at": "2026-12-02T02:06:54Z",
+      "replied_at": "2026-12-02T02:23:34Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2912,14 +2952,19 @@
       "inbound_at": "2026-11-30T09:55:47Z"
     },
     {
-      "thread_id": "19ff86ca3d75a293",
-      "case": "Disney+ 聯盟式 × YY（Impact NT$47,250 撥款未入帳，WPP 開 ticket 中）",
-      "inbound_at": "2026-11-30T10:12:10Z"
-    },
-    {
       "thread_id": "1a234e7891b97bb4",
       "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（對方確認合作細節，待我方提供委刊單）",
       "inbound_at": "2026-12-02T06:50:48Z"
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "case": "Samsung Odyssey G5 × 梅伯（螢幕已送達 2B 警衛，待我方確認收件）",
+      "inbound_at": "2026-12-03T08:05:50Z"
+    },
+    {
+      "thread_id": "1a235513c22c1aff",
+      "case": "回歸線娛樂 貴賓體驗場 × YY（待提供收件人姓名／地址／電話以寄送特典與貴賓票）",
+      "inbound_at": "2026-12-03T08:58:29Z"
     }
   ]
 }
