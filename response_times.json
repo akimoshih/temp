@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 287,
+ "sample_size": 288,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10983.0
   },
   "oliver": {
-   "n": 206,
-   "median_min": 1403.4,
-   "mean_min": 2425.5,
-   "p90_min": 6305.1,
-   "work_median_min": 565.5,
-   "work_mean_min": 824.8,
-   "within_4h_pct": 24.3,
+   "n": 207,
+   "median_min": 1402.8,
+   "mean_min": 2420.0,
+   "p90_min": 6304.2,
+   "work_median_min": 564.0,
+   "work_mean_min": 823.0,
+   "within_4h_pct": 24.2,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 287,
-  "median_min": 1249.5,
-  "mean_min": 2160.6,
-  "work_median_min": 467.1,
-  "within_4h_pct": 28.2
+  "n": 288,
+  "median_min": 1251.9,
+  "mean_min": 2157.6,
+  "work_median_min": 466.8,
+  "within_4h_pct": 28.1
  },
  "pending": [
   {
@@ -141,14 +141,19 @@
    "inbound_at": "2026-12-02T06:50:48Z"
   },
   {
-   "thread_id": "1a1a6aaf81374270",
-   "case": "Samsung Odyssey G5 × 梅伯（螢幕已送達 2B 警衛，待我方確認收件）",
-   "inbound_at": "2026-12-03T08:05:50Z"
-  },
-  {
    "thread_id": "1a235513c22c1aff",
    "case": "回歸線娛樂 貴賓體驗場 × YY（待提供收件人姓名／地址／電話以寄送特典與貴賓票）",
    "inbound_at": "2026-12-03T08:58:29Z"
+  },
+  {
+   "thread_id": "1a181521a7cab56e",
+   "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
+   "inbound_at": "2026-12-04T03:18:08Z"
+  },
+  {
+   "thread_id": "1a212183f80b0fd3",
+   "case": "BLEACH 死神快閃店 × YY（對方希望 1/25–2/1 拍攝，待我方確認檔期）",
+   "inbound_at": "2026-12-04T04:16:46Z"
   }
  ]
 }

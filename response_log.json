@@ -2848,6 +2848,14 @@
       "inbound_at": "2026-12-02T02:06:54Z",
       "replied_at": "2026-12-02T02:23:34Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung Odyssey G5 × 梅伯（確認螢幕已收到）",
+      "inbound_at": "2026-12-03T08:05:50Z",
+      "replied_at": "2026-12-04T05:33:08Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2957,14 +2965,19 @@
       "inbound_at": "2026-12-02T06:50:48Z"
     },
     {
-      "thread_id": "1a1a6aaf81374270",
-      "case": "Samsung Odyssey G5 × 梅伯（螢幕已送達 2B 警衛，待我方確認收件）",
-      "inbound_at": "2026-12-03T08:05:50Z"
-    },
-    {
       "thread_id": "1a235513c22c1aff",
       "case": "回歸線娛樂 貴賓體驗場 × YY（待提供收件人姓名／地址／電話以寄送特典與貴賓票）",
       "inbound_at": "2026-12-03T08:58:29Z"
+    },
+    {
+      "thread_id": "1a181521a7cab56e",
+      "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
+      "inbound_at": "2026-12-04T03:18:08Z"
+    },
+    {
+      "thread_id": "1a212183f80b0fd3",
+      "case": "BLEACH 死神快閃店 × YY（對方希望 1/25–2/1 拍攝，待我方確認檔期）",
+      "inbound_at": "2026-12-04T04:16:46Z"
     }
   ]
 }
