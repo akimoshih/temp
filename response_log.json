@@ -2856,6 +2856,30 @@
       "inbound_at": "2026-12-03T08:05:50Z",
       "replied_at": "2026-12-04T05:33:08Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a234e7891b97bb4",
+      "responder": "oliver",
+      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（腳本限制回覆與時程調整）",
+      "inbound_at": "2026-12-02T06:50:48Z",
+      "replied_at": "2026-12-07T10:47:57Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a235513c22c1aff",
+      "responder": "oliver",
+      "case": "回歸線娛樂 貴賓體驗場 × YY＋梅伯（提供收件資訊）",
+      "inbound_at": "2026-12-03T08:58:29Z",
+      "replied_at": "2026-12-07T05:22:19Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a212183f80b0fd3",
+      "responder": "oliver",
+      "case": "BLEACH 死神快閃店 × YY（回覆 1/25–2/1 拍攝檔期）",
+      "inbound_at": "2026-12-04T04:16:46Z",
+      "replied_at": "2026-12-07T02:40:30Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2960,24 +2984,14 @@
       "inbound_at": "2026-11-30T09:55:47Z"
     },
     {
-      "thread_id": "1a234e7891b97bb4",
-      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（對方確認合作細節，待我方提供委刊單）",
-      "inbound_at": "2026-12-02T06:50:48Z"
-    },
-    {
-      "thread_id": "1a235513c22c1aff",
-      "case": "回歸線娛樂 貴賓體驗場 × YY（待提供收件人姓名／地址／電話以寄送特典與貴賓票）",
-      "inbound_at": "2026-12-03T08:58:29Z"
-    },
-    {
       "thread_id": "1a181521a7cab56e",
       "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
       "inbound_at": "2026-12-04T03:18:08Z"
     },
     {
-      "thread_id": "1a212183f80b0fd3",
-      "case": "BLEACH 死神快閃店 × YY（對方希望 1/25–2/1 拍攝，待我方確認檔期）",
-      "inbound_at": "2026-12-04T04:16:46Z"
+      "thread_id": "1a1a66d57136b9ec",
+      "case": "EOG 無味艙 × Andrew（對方詢問勞報單／發票並邀請加 LINE）",
+      "inbound_at": "2026-12-07T05:56:59Z"
     }
   ]
 }
