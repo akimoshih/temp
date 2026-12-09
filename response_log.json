@@ -2880,6 +2880,30 @@
       "inbound_at": "2026-12-04T04:16:46Z",
       "replied_at": "2026-12-07T02:40:30Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a1a66d57136b9ec",
+      "responder": "oliver",
+      "case": "EOG 無味艙 × Andrew（再次說明發票與付款條件）",
+      "inbound_at": "2026-12-07T05:56:59Z",
+      "replied_at": "2026-12-08T06:00:54Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2077bd15d74b0a",
+      "responder": "oliver",
+      "case": "萬家福×樂家康 2027 新春 × Rio（回覆 PASS 通知）",
+      "inbound_at": "2026-12-07T09:25:17Z",
+      "replied_at": "2026-12-08T06:06:51Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1d4c102152a84b",
+      "responder": "oliver",
+      "case": "爭鮮 × 知名日本動畫 × YY（回覆 PASS 通知）",
+      "inbound_at": "2026-12-07T11:24:00Z",
+      "replied_at": "2026-12-08T06:14:17Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -2989,9 +3013,14 @@
       "inbound_at": "2026-12-04T03:18:08Z"
     },
     {
-      "thread_id": "1a1a66d57136b9ec",
-      "case": "EOG 無味艙 × Andrew（對方詢問勞報單／發票並邀請加 LINE）",
-      "inbound_at": "2026-12-07T05:56:59Z"
+      "thread_id": "1a0fba1751476d1f",
+      "case": "NIKE 跑鞋 × 梅伯（宏將索取上刊後台數據）",
+      "inbound_at": "2026-12-08T03:22:29Z"
+    },
+    {
+      "thread_id": "1a234e7891b97bb4",
+      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單須加腳本對焦條款後回簽）",
+      "inbound_at": "2026-12-08T03:02:34Z"
     }
   ]
 }

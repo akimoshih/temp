@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 291,
+ "sample_size": 294,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10983.0
   },
   "oliver": {
-   "n": 210,
-   "median_min": 1418.9,
-   "mean_min": 2467.3,
-   "p90_min": 6362.9,
-   "work_median_min": 565.5,
-   "work_mean_min": 828.0,
-   "within_4h_pct": 23.8,
+   "n": 213,
+   "median_min": 1404.0,
+   "mean_min": 2450.5,
+   "p90_min": 6307.9,
+   "work_median_min": 564.0,
+   "work_mean_min": 822.6,
+   "within_4h_pct": 23.5,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 291,
-  "median_min": 1273.8,
-  "mean_min": 2194.5,
-  "work_median_min": 472.0,
-  "within_4h_pct": 27.8
+  "n": 294,
+  "median_min": 1264.0,
+  "mean_min": 2185.1,
+  "work_median_min": 469.6,
+  "within_4h_pct": 27.6
  },
  "pending": [
   {
@@ -141,9 +141,14 @@
    "inbound_at": "2026-12-04T03:18:08Z"
   },
   {
-   "thread_id": "1a1a66d57136b9ec",
-   "case": "EOG 無味艙 × Andrew（對方詢問勞報單／發票並邀請加 LINE）",
-   "inbound_at": "2026-12-07T05:56:59Z"
+   "thread_id": "1a0fba1751476d1f",
+   "case": "NIKE 跑鞋 × 梅伯（宏將索取上刊後台數據）",
+   "inbound_at": "2026-12-08T03:22:29Z"
+  },
+  {
+   "thread_id": "1a234e7891b97bb4",
+   "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單須加腳本對焦條款後回簽）",
+   "inbound_at": "2026-12-08T03:02:34Z"
   }
  ]
 }
