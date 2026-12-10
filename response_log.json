@@ -2904,6 +2904,54 @@
       "inbound_at": "2026-12-07T11:24:00Z",
       "replied_at": "2026-12-08T06:14:17Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a25a77573b6f628",
+      "responder": "oliver",
+      "case": "野獸國商品開箱 × YY（詢問盲盒形式與 IG Story 曝光）",
+      "inbound_at": "2026-12-08T06:00:00Z",
+      "replied_at": "2026-12-09T11:00:58Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a258879326b3b2e",
+      "responder": "jasmine",
+      "case": "KINDA 有點美便便軟糖團購 × Leo（婉拒）",
+      "inbound_at": "2026-12-07T11:13:00Z",
+      "replied_at": "2026-12-09T02:00:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2588894f551745",
+      "responder": "jasmine",
+      "case": "統一超商 uniopen 聯名卡 × 主委（婉拒）",
+      "inbound_at": "2026-12-03T13:18:00Z",
+      "replied_at": "2026-12-09T02:00:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a25887ec1b07a21",
+      "responder": "jasmine",
+      "case": "KFC ×《復仇者聯盟：末日崛起》首映會 × 主委（婉拒）",
+      "inbound_at": "2026-12-01T10:47:00Z",
+      "replied_at": "2026-12-09T02:00:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a25888bf7b0e14b",
+      "responder": "jasmine",
+      "case": "排球少年＋膽大黨觀展 × 主委（婉拒）",
+      "inbound_at": "2026-12-02T07:13:00Z",
+      "replied_at": "2026-12-09T02:00:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a234e7891b97bb4",
+      "responder": "oliver",
+      "case": "Pampers 委刊單條款 × Rio（回覆條款與時程、送 legal 審閱）",
+      "inbound_at": "2026-12-08T03:02:34Z",
+      "replied_at": "2026-12-09T08:10:34Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3014,13 +3062,13 @@
     },
     {
       "thread_id": "1a0fba1751476d1f",
-      "case": "NIKE 跑鞋 × 梅伯（宏將索取上刊後台數據）",
+      "case": "NIKE 跑鞋 × 梅伯（宏將 12/09 二度索取上刊後台數據）",
       "inbound_at": "2026-12-08T03:22:29Z"
     },
     {
       "thread_id": "1a234e7891b97bb4",
-      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單須加腳本對焦條款後回簽）",
-      "inbound_at": "2026-12-08T03:02:34Z"
+      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單已送 legal 審閱，對方請確認後提供委刊單）",
+      "inbound_at": "2026-12-09T08:48:39Z"
     }
   ]
 }

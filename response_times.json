@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 294,
+ "sample_size": 300,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 81,
-   "median_min": 338.8,
-   "mean_min": 1487.1,
-   "p90_min": 4779.7,
-   "work_median_min": 323.8,
-   "work_mean_min": 525.6,
-   "within_4h_pct": 38.3,
+   "n": 85,
+   "median_min": 391.7,
+   "mean_min": 1782.4,
+   "p90_min": 5506.5,
+   "work_median_min": 334.9,
+   "work_mean_min": 598.3,
+   "within_4h_pct": 36.5,
    "fastest_min": 5.0,
-   "slowest_min": 10983.0
+   "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 213,
-   "median_min": 1404.0,
-   "mean_min": 2450.5,
-   "p90_min": 6307.9,
-   "work_median_min": 564.0,
-   "work_mean_min": 822.6,
-   "within_4h_pct": 23.5,
+   "n": 215,
+   "median_min": 1433.8,
+   "mean_min": 2443.9,
+   "p90_min": 6306.0,
+   "work_median_min": 567.1,
+   "work_mean_min": 823.3,
+   "within_4h_pct": 23.3,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 294,
-  "median_min": 1264.0,
-  "mean_min": 2185.1,
-  "work_median_min": 469.6,
-  "within_4h_pct": 27.6
+  "n": 300,
+  "median_min": 1309.6,
+  "mean_min": 2256.5,
+  "work_median_min": 488.8,
+  "within_4h_pct": 27.0
  },
  "pending": [
   {
@@ -142,13 +142,13 @@
   },
   {
    "thread_id": "1a0fba1751476d1f",
-   "case": "NIKE 跑鞋 × 梅伯（宏將索取上刊後台數據）",
+   "case": "NIKE 跑鞋 × 梅伯（宏將 12/09 二度索取上刊後台數據）",
    "inbound_at": "2026-12-08T03:22:29Z"
   },
   {
    "thread_id": "1a234e7891b97bb4",
-   "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單須加腳本對焦條款後回簽）",
-   "inbound_at": "2026-12-08T03:02:34Z"
+   "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單已送 legal 審閱，對方請確認後提供委刊單）",
+   "inbound_at": "2026-12-09T08:48:39Z"
   }
  ]
 }
