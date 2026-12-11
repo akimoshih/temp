@@ -2952,6 +2952,38 @@
       "inbound_at": "2026-12-08T03:02:34Z",
       "replied_at": "2026-12-09T08:10:34Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a18b48c3dff8207",
+      "responder": "oliver",
+      "case": "2027 新年運動品牌 × Andrew（詢問檔期能否改至 2 月）",
+      "inbound_at": "2026-12-10T03:58:07Z",
+      "replied_at": "2026-12-10T12:12:10Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a0fba1751476d1f",
+      "responder": "oliver",
+      "case": "NIKE 跑鞋 × 梅伯（提供上刊後台數據）",
+      "inbound_at": "2026-12-09T08:09:00Z",
+      "replied_at": "2026-12-10T05:48:00Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1f38c6a097b777",
+      "responder": "oliver",
+      "case": "康是美 × 航海王 × YY（確認腳本時程並寄出委刊單）",
+      "inbound_at": "2026-12-09T05:00:00Z",
+      "replied_at": "2026-12-10T05:23:57Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a234e7891b97bb4",
+      "responder": "oliver",
+      "case": "Pampers 委刊單條款 × Rio（回覆達睿思並附法務修訂版）",
+      "inbound_at": "2026-12-09T08:48:39Z",
+      "replied_at": "2026-12-10T11:52:00Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3021,11 +3053,6 @@
       "inbound_at": "2026-11-06T11:07:07Z"
     },
     {
-      "thread_id": "1a1c4f132ee70056",
-      "case": "台灣大哥大 Apple 專案 × Leo（對方要求 105,000 折為 100,000 未稅，待我方裁示）",
-      "inbound_at": "2026-11-11T09:47:29Z"
-    },
-    {
       "thread_id": "1a1c8d29527045d5",
       "case": "多喝水 2027 續約 × Rio（新信件串追加需求，報價草稿 T2026-0065 待寄）",
       "inbound_at": "2026-11-11T04:16:27Z"
@@ -3059,16 +3086,6 @@
       "thread_id": "1a181521a7cab56e",
       "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
       "inbound_at": "2026-12-04T03:18:08Z"
-    },
-    {
-      "thread_id": "1a0fba1751476d1f",
-      "case": "NIKE 跑鞋 × 梅伯（宏將 12/09 二度索取上刊後台數據）",
-      "inbound_at": "2026-12-08T03:22:29Z"
-    },
-    {
-      "thread_id": "1a234e7891b97bb4",
-      "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單已送 legal 審閱，對方請確認後提供委刊單）",
-      "inbound_at": "2026-12-09T08:48:39Z"
     }
   ]
 }

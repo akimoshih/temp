@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 300,
+ "sample_size": 304,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 215,
+   "n": 219,
    "median_min": 1433.8,
-   "mean_min": 2443.9,
-   "p90_min": 6306.0,
+   "mean_min": 2421.6,
+   "p90_min": 6302.4,
    "work_median_min": 567.1,
-   "work_mean_min": 823.3,
-   "within_4h_pct": 23.3,
+   "work_mean_min": 818.5,
+   "within_4h_pct": 22.8,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 300,
+  "n": 304,
   "median_min": 1309.6,
-  "mean_min": 2256.5,
+  "mean_min": 2242.9,
   "work_median_min": 488.8,
-  "within_4h_pct": 27.0
+  "within_4h_pct": 26.6
  },
  "pending": [
   {
@@ -101,11 +101,6 @@
    "inbound_at": "2026-11-06T11:07:07Z"
   },
   {
-   "thread_id": "1a1c4f132ee70056",
-   "case": "台灣大哥大 Apple 專案 × Leo（對方要求 105,000 折為 100,000 未稅，待我方裁示）",
-   "inbound_at": "2026-11-11T09:47:29Z"
-  },
-  {
    "thread_id": "1a1c8d29527045d5",
    "case": "多喝水 2027 續約 × Rio（新信件串追加需求，報價草稿 T2026-0065 待寄）",
    "inbound_at": "2026-11-11T04:16:27Z"
@@ -139,16 +134,6 @@
    "thread_id": "1a181521a7cab56e",
    "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
    "inbound_at": "2026-12-04T03:18:08Z"
-  },
-  {
-   "thread_id": "1a0fba1751476d1f",
-   "case": "NIKE 跑鞋 × 梅伯（宏將 12/09 二度索取上刊後台數據）",
-   "inbound_at": "2026-12-08T03:22:29Z"
-  },
-  {
-   "thread_id": "1a234e7891b97bb4",
-   "case": "Pampers 奢寵黑金幫新生禮盒 × Rio（委刊單已送 legal 審閱，對方請確認後提供委刊單）",
-   "inbound_at": "2026-12-09T08:48:39Z"
   }
  ]
 }
