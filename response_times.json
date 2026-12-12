@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 304,
+ "sample_size": 308,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 219,
-   "median_min": 1433.8,
-   "mean_min": 2421.6,
-   "p90_min": 6302.4,
-   "work_median_min": 567.1,
-   "work_mean_min": 818.5,
-   "within_4h_pct": 22.8,
+   "n": 223,
+   "median_min": 1438.1,
+   "mean_min": 2432.5,
+   "p90_min": 6244.0,
+   "work_median_min": 586.5,
+   "work_mean_min": 827.8,
+   "within_4h_pct": 22.4,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 304,
-  "median_min": 1309.6,
-  "mean_min": 2242.9,
-  "work_median_min": 488.8,
-  "within_4h_pct": 26.6
+  "n": 308,
+  "median_min": 1334.5,
+  "mean_min": 2253.1,
+  "work_median_min": 502.8,
+  "within_4h_pct": 26.3
  },
  "pending": [
   {
@@ -134,6 +134,11 @@
    "thread_id": "1a181521a7cab56e",
    "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
    "inbound_at": "2026-12-04T03:18:08Z"
+  },
+  {
+   "thread_id": "1a212183f80b0fd3",
+   "case": "BLEACH 死神快閃店 × YY（羚邦請我方提供公關品收件資訊）",
+   "inbound_at": "2026-12-11T08:22:03Z"
   }
  ]
 }
