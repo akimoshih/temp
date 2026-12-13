@@ -3016,6 +3016,14 @@
       "inbound_at": "2026-12-10T05:20:00Z",
       "replied_at": "2026-12-11T07:54:13Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a235513c22c1aff",
+      "responder": "oliver",
+      "case": "回歸線娛樂貴賓場 × YY＋梅伯（回覆已收到特典與貴賓票）",
+      "inbound_at": "2026-12-08T03:07:00Z",
+      "replied_at": "2026-12-11T07:39:18Z",
+      "confident": true
     }
   ],
   "pending": [
