@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 309,
+ "sample_size": 310,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 224,
-   "median_min": 1441.0,
-   "mean_min": 2442.1,
-   "p90_min": 6215.7,
-   "work_median_min": 590.2,
-   "work_mean_min": 833.4,
-   "within_4h_pct": 22.3,
+   "n": 225,
+   "median_min": 1443.9,
+   "mean_min": 2442.0,
+   "p90_min": 6187.4,
+   "work_median_min": 586.5,
+   "work_mean_min": 829.7,
+   "within_4h_pct": 22.2,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 309,
-  "median_min": 1343.0,
-  "mean_min": 2260.6,
-  "work_median_min": 503.0,
-  "within_4h_pct": 26.2
+  "n": 310,
+  "median_min": 1345.5,
+  "mean_min": 2261.1,
+  "work_median_min": 502.8,
+  "within_4h_pct": 26.1
  },
  "pending": [
   {
@@ -139,6 +139,11 @@
    "thread_id": "1a212183f80b0fd3",
    "case": "BLEACH 死神快閃店 × YY（羚邦請我方提供公關品收件資訊）",
    "inbound_at": "2026-12-11T08:22:03Z"
+  },
+  {
+   "thread_id": "1a264b15374ec039",
+   "case": "ALUXE × Disney Princess 體驗活動 × YY（好物數位請提供 LINE／手機、邀請函收件資訊、寄放需求）",
+   "inbound_at": "2026-12-13T06:40:40Z"
   }
  ]
 }

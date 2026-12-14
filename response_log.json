@@ -3024,6 +3024,14 @@
       "inbound_at": "2026-12-08T03:07:00Z",
       "replied_at": "2026-12-11T07:39:18Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a18b48c3dff8207",
+      "responder": "oliver",
+      "case": "2027 新年運動品牌 × Andrew（回覆組合優惠價與交稿工作天）",
+      "inbound_at": "2026-12-11T12:55:59Z",
+      "replied_at": "2026-12-13T05:01:00Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3131,6 +3139,11 @@
       "thread_id": "1a212183f80b0fd3",
       "case": "BLEACH 死神快閃店 × YY（羚邦請我方提供公關品收件資訊）",
       "inbound_at": "2026-12-11T08:22:03Z"
+    },
+    {
+      "thread_id": "1a264b15374ec039",
+      "case": "ALUXE × Disney Princess 體驗活動 × YY（好物數位請提供 LINE／手機、邀請函收件資訊、寄放需求）",
+      "inbound_at": "2026-12-13T06:40:40Z"
     }
   ]
 }
