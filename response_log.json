@@ -3032,6 +3032,78 @@
       "inbound_at": "2026-12-11T12:55:59Z",
       "replied_at": "2026-12-13T05:01:00Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a272abb43a6cb39",
+      "responder": "oliver",
+      "case": "AsiaKOL 智慧生活配件 × YY（報專案組合優惠價 $95,000）",
+      "inbound_at": "2026-12-09T04:56:00Z",
+      "replied_at": "2026-12-14T03:49:07Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a273463d38042a0",
+      "responder": "jasmine",
+      "case": "AsiaKOL 手機品牌 × 韓團演唱會 × Leo（報價 $350,000／優惠 $300,000）",
+      "inbound_at": "2026-12-10T06:17:00Z",
+      "replied_at": "2026-12-14T06:38:19Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a27349c5bb0b455",
+      "responder": "jasmine",
+      "case": "AsiaKOL 手機品牌 × 韓團演唱會 × 主委（建議改 2 則 IG Story $100,000）",
+      "inbound_at": "2026-12-10T06:17:00Z",
+      "replied_at": "2026-12-14T06:42:12Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2734c67a469ce4",
+      "responder": "jasmine",
+      "case": "野獸國 × 7-11 花木蘭春節福袋 × 主委（婉拒）",
+      "inbound_at": "2026-12-14T02:00:00Z",
+      "replied_at": "2026-12-14T06:45:03Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a27290b539e08b5",
+      "responder": "oliver",
+      "case": "開團樂 FANSHOPPING 團購 × YY（婉拒）",
+      "inbound_at": "2026-12-14T02:00:00Z",
+      "replied_at": "2026-12-14T03:19:38Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a272b97a1c88584",
+      "responder": "oliver",
+      "case": "Rove Lab × YY（婉拒）",
+      "inbound_at": "2026-12-14T02:00:00Z",
+      "replied_at": "2026-12-14T04:04:10Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a212183f80b0fd3",
+      "responder": "oliver",
+      "case": "BLEACH 死神快閃店 × YY（提供公關品收件資訊）",
+      "inbound_at": "2026-12-11T08:22:03Z",
+      "replied_at": "2026-12-14T03:14:47Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a264b15374ec039",
+      "responder": "oliver",
+      "case": "ALUXE × Disney Princess × YY（提供出席與收件資訊）",
+      "inbound_at": "2026-12-13T06:40:40Z",
+      "replied_at": "2026-12-14T05:36:23Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1f23da0d603521",
+      "responder": "oliver",
+      "case": "木棉花《庫洛魔法使》特典公關品 × YY（回報已收到並分享）",
+      "inbound_at": "2026-12-14T02:00:00Z",
+      "replied_at": "2026-12-14T11:57:06Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3134,16 +3206,6 @@
       "thread_id": "1a181521a7cab56e",
       "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
       "inbound_at": "2026-12-04T03:18:08Z"
-    },
-    {
-      "thread_id": "1a212183f80b0fd3",
-      "case": "BLEACH 死神快閃店 × YY（羚邦請我方提供公關品收件資訊）",
-      "inbound_at": "2026-12-11T08:22:03Z"
-    },
-    {
-      "thread_id": "1a264b15374ec039",
-      "case": "ALUXE × Disney Princess 體驗活動 × YY（好物數位請提供 LINE／手機、邀請函收件資訊、寄放需求）",
-      "inbound_at": "2026-12-13T06:40:40Z"
     }
   ]
 }
