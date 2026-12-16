@@ -1601,5 +1601,22 @@
       "draft_id": "r7864528615853283692",
       "replied_to_message_id": "1a25e1a587589297"
     }
+  },
+  {
+    "task_id": "T2026-0077",
+    "type": "報價回信",
+    "thread_id": "1a27e145c4e59240",
+    "case": "CoCo 都可 1 月太妃焦糖布丁系列 × Rio＋主委",
+    "assignee": "jasmine",
+    "status": "草稿已建立",
+    "created": "2026-12-16",
+    "note": "群巢數位行銷 Hazel 指名 Rio 與主委詢問 IG 短影音方案、報價與檔期，依價目表提供 Reels／限動／授權報價，跨平台與贈送限動等項以【請確認】標示待人工補。",
+    "draft": {
+      "to": "hazel@hivemktlab.com",
+      "cc": "akimo@dcard.cc",
+      "subject": "Re: CoCo都可 1月太妃焦糖布丁系列 宣傳 合作邀約",
+      "draft_id": "r-5680098302915230377",
+      "replied_to_message_id": "1a27e5cb544d87fd"
+    }
   }
 ]
