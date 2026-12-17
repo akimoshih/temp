@@ -1618,5 +1618,22 @@
       "draft_id": "r-5680098302915230377",
       "replied_to_message_id": "1a27e5cb544d87fd"
     }
+  },
+  {
+    "task_id": "T2026-0078",
+    "type": "報價回信",
+    "thread_id": "1a1f1fe152a38a2d",
+    "case": "德國 Emma 床墊 2027 年度合作 × YY",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-17",
+    "note": "CAPSULE Ally 回報客戶有意願並請確認最終項目與費用，草稿依先前報價確認雙 11 YT 完整企劃影片＋FB 導流 $50,000、618 YT 短置入 $40,000，並補充過稿、Hashtag、請款與廣告主加購條件；實際上線日以【請確認】標示。",
+    "draft": {
+      "to": "ally@capsulecorporation.cc",
+      "cc": "bpu@capsulecorporation.cc, joey.lin@capsulecorporation.cc, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【CAPSULE】德國 Emma 床墊 X YY少女｜2027 年合作意願&報價洽詢",
+      "draft_id": "r2611167527152454099",
+      "replied_to_message_id": "1a27e99729258b56"
+    }
   }
 ]

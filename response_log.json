@@ -3104,6 +3104,30 @@
       "inbound_at": "2026-12-14T02:00:00Z",
       "replied_at": "2026-12-14T11:57:06Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a27e9a7708f5722",
+      "responder": "jasmine",
+      "case": "肯德基 CNY 金沙無骨雞腿棒 × Leo＋主委",
+      "inbound_at": "2026-12-16T11:30:52Z",
+      "replied_at": "2026-12-16T11:55:34Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a27e966fb665252",
+      "responder": "jasmine",
+      "case": "統一藥品 利捷維 9力應援飲 × Leo",
+      "inbound_at": "2026-12-15T12:13:00Z",
+      "replied_at": "2026-12-16T11:21:46Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a27d00eba07d172",
+      "responder": "oliver",
+      "case": "cacaFly × 中華電信 防駭守門員 × Rio",
+      "inbound_at": "2026-12-16T03:08:00Z",
+      "replied_at": "2026-12-16T03:58:23Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3206,6 +3230,21 @@
       "thread_id": "1a181521a7cab56e",
       "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
       "inbound_at": "2026-12-04T03:18:08Z"
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "case": "Samsung 電競顯示器 × 梅伯（待提供上線日期時間、12/18 前開立發票、填供應商資料）",
+      "inbound_at": "2026-12-16T03:10:34Z"
+    },
+    {
+      "thread_id": "1a1f1fe152a38a2d",
+      "case": "德國 Emma 床墊 × YY（客戶有意願，待我方確認最終項目與費用）",
+      "inbound_at": "2026-12-16T11:24:37Z"
+    },
+    {
+      "thread_id": "1a27e145c4e59240",
+      "case": "CoCo 都可 × Rio＋主委（報價草稿 T2026-0077 待寄）",
+      "inbound_at": "2026-12-16T10:18:17Z"
     }
   ]
 }
