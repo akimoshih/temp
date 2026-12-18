@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 322,
+ "sample_size": 324,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 90,
-   "median_min": 392.2,
-   "mean_min": 1830.8,
-   "p90_min": 5781.7,
-   "work_median_min": 336.8,
-   "work_mean_min": 602.0,
-   "within_4h_pct": 35.6,
+   "n": 91,
+   "median_min": 391.7,
+   "mean_min": 1812.9,
+   "p90_min": 5781.3,
+   "work_median_min": 334.9,
+   "work_mean_min": 597.7,
+   "within_4h_pct": 36.3,
    "fastest_min": 5.0,
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 232,
-   "median_min": 1435.9,
-   "mean_min": 2425.9,
-   "p90_min": 6272.3,
-   "work_median_min": 565.5,
-   "work_mean_min": 818.0,
-   "within_4h_pct": 22.8,
+   "n": 233,
+   "median_min": 1438.1,
+   "mean_min": 2432.9,
+   "p90_min": 6244.0,
+   "work_median_min": 567.1,
+   "work_mean_min": 821.0,
+   "within_4h_pct": 22.7,
    "fastest_min": 6.1,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 322,
+  "n": 324,
   "median_min": 1345.5,
-  "mean_min": 2259.6,
+  "mean_min": 2258.8,
   "work_median_min": 497.1,
-  "within_4h_pct": 26.4
+  "within_4h_pct": 26.5
  },
  "pending": [
   {

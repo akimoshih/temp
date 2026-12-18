@@ -3128,6 +3128,22 @@
       "inbound_at": "2026-12-16T03:08:00Z",
       "replied_at": "2026-12-16T03:58:23Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a2086eae4337683",
+      "responder": "jasmine",
+      "case": "白蘭氏養蔘元氣凍 × 主委（對方告知未成案，回覆致謝）",
+      "inbound_at": "2026-12-17T07:07:22Z",
+      "replied_at": "2026-12-17T10:33:39Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a264b15374ec039",
+      "responder": "oliver",
+      "case": "ALUXE × Disney Princess × YY（確認入場方式與標記帳號）",
+      "inbound_at": "2026-12-14T09:29:55Z",
+      "replied_at": "2026-12-17T05:02:34Z",
+      "confident": true
     }
   ],
   "pending": [
