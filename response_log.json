@@ -3144,6 +3144,30 @@
       "inbound_at": "2026-12-14T09:29:55Z",
       "replied_at": "2026-12-17T05:02:34Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung 電競顯示器 × 梅伯（回覆上線時間與成效、提供發票與供應商資料）",
+      "inbound_at": "2026-12-18T03:49:14Z",
+      "replied_at": "2026-12-18T09:59:48Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1a6aaf81374270",
+      "responder": "oliver",
+      "case": "Samsung 電競顯示器 × 梅伯（補上存摺封面）",
+      "inbound_at": "2026-12-18T10:54:00Z",
+      "replied_at": "2026-12-18T11:01:32Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a27e9a7708f5722",
+      "responder": "jasmine",
+      "case": "肯德基 CNY × Leo＋主委（回覆主委可轉發 IG Story、不接協作）",
+      "inbound_at": "2026-12-18T05:29:00Z",
+      "replied_at": "2026-12-18T09:03:52Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3248,19 +3272,24 @@
       "inbound_at": "2026-12-04T03:18:08Z"
     },
     {
-      "thread_id": "1a1a6aaf81374270",
-      "case": "Samsung 電競顯示器 × 梅伯（待提供上線日期時間、12/18 前開立發票、填供應商資料）",
-      "inbound_at": "2026-12-16T03:10:34Z"
-    },
-    {
       "thread_id": "1a1f1fe152a38a2d",
-      "case": "德國 Emma 床墊 × YY（客戶有意願，待我方確認最終項目與費用）",
-      "inbound_at": "2026-12-16T11:24:37Z"
+      "case": "德國 Emma 床墊 × YY（對方追問雙 11 完整企劃影片的可行性，待說明 YY 內容規劃）",
+      "inbound_at": "2026-12-18T10:44:46Z"
     },
     {
       "thread_id": "1a27e145c4e59240",
       "case": "CoCo 都可 × Rio＋主委（報價草稿 T2026-0077 待寄）",
       "inbound_at": "2026-12-16T10:18:17Z"
+    },
+    {
+      "thread_id": "1a27e9a7708f5722",
+      "case": "肯德基 CNY 金沙無骨雞腿棒 × Leo＋主委（待確認主委 Threads 花絮是否開放與費用）",
+      "inbound_at": "2026-12-18T10:25:01Z"
+    },
+    {
+      "thread_id": "1a283b4cc270fbb5",
+      "case": "《小魔女 DoReMi》POP-UP × YY（對方提議改平日採訪，待評估檔期）",
+      "inbound_at": "2026-12-18T02:02:38Z"
     }
   ]
 }
