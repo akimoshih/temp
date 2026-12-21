@@ -1652,5 +1652,22 @@
       "draft_id": "r-2707605062186746502",
       "replied_to_message_id": "1a288343e6e2237c"
     }
+  },
+  {
+    "task_id": "T2026-0080",
+    "type": "報價回信",
+    "thread_id": "1a2980194073c19f",
+    "case": "訊聯 Exo cake 頭皮療程推廣 × 梅伯",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-21",
+    "note": "萬心行銷 Yuki 邀梅伯推廣 Exo cake 頭皮療程、期待 Reels＋數則限動並詢問互惠可行性；草稿依價目表報 Reels $50,000、限動動態 $20,000／靜態 $12,000、廣告主兩週 $8,000，限動則數、互惠與否、檔期以【請確認】標示。",
+    "draft": {
+      "to": "yuki.peipei@one-sync.io",
+      "cc": "lucasmao@one-sync.io, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 訊聯 Exo cake 合作邀約詢問",
+      "draft_id": "r4015045649798213553",
+      "replied_to_message_id": "1a2981380a2bfd51"
+    }
   }
 ]
