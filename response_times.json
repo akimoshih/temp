@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 327,
+ "sample_size": 331,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 92,
-   "median_min": 371.9,
-   "mean_min": 1795.6,
-   "p90_min": 5764.4,
-   "work_median_min": 330.4,
-   "work_mean_min": 593.5,
-   "within_4h_pct": 37.0,
+   "n": 93,
+   "median_min": 352.1,
+   "mean_min": 1779.0,
+   "p90_min": 5747.5,
+   "work_median_min": 326.0,
+   "work_mean_min": 589.9,
+   "within_4h_pct": 36.6,
    "fastest_min": 5.0,
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 235,
-   "median_min": 1433.8,
-   "mean_min": 2413.8,
-   "p90_min": 6187.4,
-   "work_median_min": 564.0,
-   "work_mean_min": 815.7,
-   "within_4h_pct": 23.0,
-   "fastest_min": 6.1,
+   "n": 238,
+   "median_min": 1430.2,
+   "mean_min": 2397.2,
+   "p90_min": 6102.6,
+   "work_median_min": 563.4,
+   "work_mean_min": 810.0,
+   "within_4h_pct": 23.1,
+   "fastest_min": 3.2,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 327,
-  "median_min": 1326.1,
-  "mean_min": 2239.9,
+  "n": 331,
+  "median_min": 1312.0,
+  "mean_min": 2223.5,
   "work_median_min": 486.1,
   "within_4h_pct": 26.9
  },
@@ -156,9 +156,14 @@
    "inbound_at": "2026-12-18T02:02:38Z"
   },
   {
-   "thread_id": "1a166bd3c77aec2e",
-   "case": "INNISFREE 牛奶水 × YY（結案需提供貼文後台數據截圖）",
-   "inbound_at": "2026-12-21T00:00:00Z"
+   "thread_id": "1a1abcb5b7794841",
+   "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
+   "inbound_at": "2026-12-21T11:33:01Z"
+  },
+  {
+   "thread_id": "1a2980194073c19f",
+   "case": "訊聯 Exo cake × 梅伯（報價草稿 T2026-0080 待寄）",
+   "inbound_at": "2026-12-21T10:08:27Z"
   }
  ]
 }

@@ -1669,5 +1669,23 @@
       "draft_id": "r4015045649798213553",
       "replied_to_message_id": "1a2981380a2bfd51"
     }
+  },
+  {
+    "task_id": "T2026-0081",
+    "type": "委刊單",
+    "thread_id": "1a27e9a7708f5722",
+    "case": "肯德基 KFC CNY 金沙無骨雞腿棒 × Leo＋主委",
+    "assignee": "jasmine",
+    "status": "草稿已建立",
+    "created": "2026-12-22",
+    "note": "貝立德確認成案並提供廠商資料，產出委刊單 V20261222-01（$220,000 net、2027/1 月底上線），草稿請對方確認後用印回傳。",
+    "drive_url": "https://drive.google.com/file/d/1UX9yyxG_n0gdLBTUdUjC4nh_hX6uYHe4/view?usp=drivesdk",
+    "draft": {
+      "to": "Andy.Huang@dxglobal.com",
+      "cc": "akimo@dcard.cc",
+      "subject": "Re: 【貝立德】肯德基CNY金沙無骨雞腿棒 合作洽詢(吳至晟)",
+      "draft_id": "r-3499532412333839876",
+      "replied_to_message_id": "1a298cf444cb6fc0"
+    }
   }
 ]
