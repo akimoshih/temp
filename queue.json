@@ -1687,5 +1687,39 @@
       "draft_id": "r-3499532412333839876",
       "replied_to_message_id": "1a298cf444cb6fc0"
     }
+  },
+  {
+    "task_id": "T2026-0082",
+    "type": "報價回信",
+    "thread_id": "1a29d4f7f317e9be",
+    "case": "羅技 Alto Keys K98S 機械式靜音無線鍵盤 × YY",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-23",
+    "note": "尚谷 Dora 追問授權整包價、上架授權期限與同版設計多比例計價；草稿重述分項報價並以【請確認】標示整包週/月報價、上架授權期間、多比例是否計為一款、來信附圖報價表核對。",
+    "draft": {
+      "to": "dora@mimedia.com.tw",
+      "cc": "doris@mimedia.com.tw, kingblack@mimedia.com.tw, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【IG Reels 合作】羅技 Alto Keys K98S 機械式靜音無線鍵盤｜YY☁️逸筠",
+      "draft_id": "r8514342424828314123",
+      "replied_to_message_id": "1a2a0dc909164b4e"
+    }
+  },
+  {
+    "task_id": "T2026-0083",
+    "type": "報價回信",
+    "thread_id": "1a2980194073c19f",
+    "case": "訊聯 Exo cake 頭皮療程 × 梅伯",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-23",
+    "note": "萬心行銷 Yuki 補充療程資訊（拉髮密／髮力現＋Exocake 雷射生髮）；草稿提供梅伯 Reels 50,000、限動靜態 12,000／動態 20,000 與授權分項，並以【請確認】標示限動則數、互惠抵換金額、梅伯對醫療療程的意願與檔期。",
+    "draft": {
+      "to": "yuki.peipei@one-sync.io",
+      "cc": "lucasmao@one-sync.io, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 訊聯 Exo cake 合作邀約詢問",
+      "draft_id": "r3670422559491654115",
+      "replied_to_message_id": "1a2a2603f835f5d0"
+    }
   }
 ]
