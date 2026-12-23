@@ -3200,6 +3200,118 @@
       "inbound_at": "2026-12-21T04:46:46Z",
       "replied_at": "2026-12-21T09:00:24Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a29de5e44fe2eab",
+      "responder": "oliver",
+      "case": "漢堡王 開運金球堡 × 梅伯（報價）",
+      "inbound_at": "2026-12-22T07:33:00Z",
+      "replied_at": "2026-12-22T13:16:20Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29dd236d9a3b9e",
+      "responder": "oliver",
+      "case": "AsiaKOL 3C 耳機新品 × 梅伯（報價）",
+      "inbound_at": "2026-12-22T05:14:00Z",
+      "replied_at": "2026-12-22T12:54:52Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29dc276c0521ff",
+      "responder": "oliver",
+      "case": "普拿疼肌立 2027 勞動節 × 梅伯（報價）",
+      "inbound_at": "2026-12-21T10:37:00Z",
+      "replied_at": "2026-12-22T12:37:39Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d4f7f317e9be",
+      "responder": "oliver",
+      "case": "羅技 Alto Keys K98S × YY（報價）",
+      "inbound_at": "2026-12-21T10:32:00Z",
+      "replied_at": "2026-12-22T10:32:04Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d5621251c26a",
+      "responder": "oliver",
+      "case": "樂扣樂扣 2027 × YY（詢問改用冷飲呈現）",
+      "inbound_at": "2026-12-21T05:32:00Z",
+      "replied_at": "2026-12-22T10:39:17Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d077df797290",
+      "responder": "oliver",
+      "case": "可果美線下活動 × 梅伯（詢問合作創作者）",
+      "inbound_at": "2026-12-18T10:05:00Z",
+      "replied_at": "2026-12-22T09:13:25Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29c0a84005a766",
+      "responder": "oliver",
+      "case": "軒尼詩 2027 新春活動 × Rio（婉拒）",
+      "inbound_at": "2026-12-21T08:07:00Z",
+      "replied_at": "2026-12-22T04:37:06Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d6020842ad0c",
+      "responder": "oliver",
+      "case": "bimobimo × YY（婉拒）",
+      "inbound_at": "2026-12-18T01:12:00Z",
+      "replied_at": "2026-12-22T10:50:14Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d5eb150a23bd",
+      "responder": "oliver",
+      "case": "心心甜心屋牛軋糖團購 × YY（婉拒）",
+      "inbound_at": "2026-12-17T05:10:00Z",
+      "replied_at": "2026-12-22T10:48:39Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d5bd433dbe83",
+      "responder": "oliver",
+      "case": "PointLife 發酵液團購 × YY（婉拒）",
+      "inbound_at": "2026-12-18T04:39:00Z",
+      "replied_at": "2026-12-22T10:45:34Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d5a7ea0cce39",
+      "responder": "oliver",
+      "case": "OPPO 智慧手錶 × YY（婉拒）",
+      "inbound_at": "2026-12-21T09:39:00Z",
+      "replied_at": "2026-12-22T10:44:04Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a29d578246306aa",
+      "responder": "oliver",
+      "case": "首爾 Cellier Clinic × YY（婉拒）",
+      "inbound_at": "2026-12-21T04:13:00Z",
+      "replied_at": "2026-12-22T10:40:49Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a283be2f03013bf",
+      "responder": "oliver",
+      "case": "Medifor Hair × YY（對方告知未成行後致謝）",
+      "inbound_at": "2026-12-21T23:22:00Z",
+      "replied_at": "2026-12-22T03:43:57Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2980194073c19f",
+      "responder": "oliver",
+      "case": "訊聯 Exo cake × 梅伯（追問療程內容）",
+      "inbound_at": "2026-12-21T10:08:27Z",
+      "replied_at": "2026-12-22T03:51:22Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3327,11 +3439,6 @@
       "thread_id": "1a1abcb5b7794841",
       "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
       "inbound_at": "2026-12-21T11:33:01Z"
-    },
-    {
-      "thread_id": "1a2980194073c19f",
-      "case": "訊聯 Exo cake × 梅伯（報價草稿 T2026-0080 待寄）",
-      "inbound_at": "2026-12-21T10:08:27Z"
     }
   ]
 }

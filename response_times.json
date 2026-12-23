@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 331,
+ "sample_size": 345,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 238,
-   "median_min": 1430.2,
-   "mean_min": 2397.2,
-   "p90_min": 6102.6,
-   "work_median_min": 563.4,
-   "work_mean_min": 810.0,
-   "within_4h_pct": 23.1,
+   "n": 252,
+   "median_min": 1439.1,
+   "mean_min": 2411.4,
+   "p90_min": 6283.1,
+   "work_median_min": 571.2,
+   "work_mean_min": 811.6,
+   "within_4h_pct": 21.8,
    "fastest_min": 3.2,
    "slowest_min": 12746.1
   }
  },
  "overall": {
-  "n": 331,
-  "median_min": 1312.0,
-  "mean_min": 2223.5,
-  "work_median_min": 486.1,
-  "within_4h_pct": 26.9
+  "n": 345,
+  "median_min": 1343.0,
+  "mean_min": 2240.9,
+  "work_median_min": 502.6,
+  "within_4h_pct": 25.8
  },
  "pending": [
   {
@@ -159,11 +159,6 @@
    "thread_id": "1a1abcb5b7794841",
    "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
    "inbound_at": "2026-12-21T11:33:01Z"
-  },
-  {
-   "thread_id": "1a2980194073c19f",
-   "case": "訊聯 Exo cake × 梅伯（報價草稿 T2026-0080 待寄）",
-   "inbound_at": "2026-12-21T10:08:27Z"
   }
  ]
 }
