@@ -1721,5 +1721,22 @@
       "draft_id": "r3670422559491654115",
       "replied_to_message_id": "1a2a2603f835f5d0"
     }
+  },
+  {
+    "task_id": "T2026-0084",
+    "type": "報價回信",
+    "thread_id": "1a29dd236d9a3b9e",
+    "case": "AsiaKOL 3C 耳夾式耳機新品 × 梅伯",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-24",
+    "note": "AsiaKOL Chloe 對焦整體報價 NT$90,000 並詢問是否含競品條款；草稿確認三項明細、說明自主競品迴避慣例，並以【請確認】標示競品條款計價、影片切角、洞察截圖與手機品牌。",
+    "draft": {
+      "to": "collaboration@asiakol.com",
+      "cc": "akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【AsiaKOL】國際知名 3C 品牌 耳機新品 Instagram 合作邀約 | 梅伯",
+      "draft_id": "r9047260852007046592",
+      "replied_to_message_id": "1a2a2ab93393d8cd"
+    }
   }
 ]

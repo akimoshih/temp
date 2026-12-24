@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 345,
+ "sample_size": 349,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 252,
+   "n": 256,
    "median_min": 1439.1,
-   "mean_min": 2411.4,
-   "p90_min": 6283.1,
+   "mean_min": 2756.1,
+   "p90_min": 6324.0,
    "work_median_min": 571.2,
-   "work_mean_min": 811.6,
-   "within_4h_pct": 21.8,
+   "work_mean_min": 910.8,
+   "within_4h_pct": 22.3,
    "fastest_min": 3.2,
-   "slowest_min": 12746.1
+   "slowest_min": 90403.0
   }
  },
  "overall": {
-  "n": 345,
+  "n": 349,
   "median_min": 1343.0,
-  "mean_min": 2240.9,
+  "mean_min": 2495.7,
   "work_median_min": 502.6,
-  "within_4h_pct": 25.8
+  "within_4h_pct": 26.1
  },
  "pending": [
   {
@@ -86,11 +86,6 @@
    "inbound_at": "2026-10-15T05:08:51Z"
   },
   {
-   "thread_id": "19fc720deb272941",
-   "case": "Lenor 蘭諾 × Rio（對方已回簽委刊單，待我方確認）",
-   "inbound_at": "2026-10-21T08:57:39Z"
-  },
-  {
    "thread_id": "1a1349135b52eee0",
    "case": "Suntory VARON × Leo（DAC 10/28 提供 Brief，待評估拍攝與走期）",
    "inbound_at": "2026-10-28T07:03:00Z"
@@ -141,11 +136,6 @@
    "inbound_at": "2026-12-18T10:44:46Z"
   },
   {
-   "thread_id": "1a27e145c4e59240",
-   "case": "CoCo 都可 × Rio＋主委（報價草稿 T2026-0077 待寄）",
-   "inbound_at": "2026-12-16T10:18:17Z"
-  },
-  {
    "thread_id": "1a27e9a7708f5722",
    "case": "肯德基 CNY 金沙無骨雞腿棒 × Leo＋主委（待確認主委 Threads 花絮是否開放與費用）",
    "inbound_at": "2026-12-18T10:25:01Z"
@@ -159,6 +149,21 @@
    "thread_id": "1a1abcb5b7794841",
    "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
    "inbound_at": "2026-12-21T11:33:01Z"
+  },
+  {
+   "thread_id": "1a29d4f7f317e9be",
+   "case": "羅技 Alto Keys K98S × YY（對方追問授權整包價，草稿 T2026-0082 待寄）",
+   "inbound_at": "2026-12-23T03:05:25Z"
+  },
+  {
+   "thread_id": "1a2980194073c19f",
+   "case": "訊聯 Exo cake 頭皮療程 × 梅伯（草稿 T2026-0083 待寄，需確認互惠與梅伯意願）",
+   "inbound_at": "2026-12-23T10:08:28Z"
+  },
+  {
+   "thread_id": "1a29dd236d9a3b9e",
+   "case": "AsiaKOL 3C 耳夾式耳機 × 梅伯（對焦 NT$90,000 與競品條款，需補影片切角與洞察數據）",
+   "inbound_at": "2026-12-23T11:30:41Z"
   }
  ]
 }
