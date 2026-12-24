@@ -1738,5 +1738,22 @@
       "draft_id": "r9047260852007046592",
       "replied_to_message_id": "1a2a2ab93393d8cd"
     }
+  },
+  {
+    "task_id": "T2026-0085",
+    "type": "報價回信",
+    "thread_id": "1a29d4f7f317e9be",
+    "case": "羅技 Alto Keys K98S 機械式靜音無線鍵盤 × YY（對方二催）",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-24",
+    "note": "尚谷 Dora 12/24 再發一封相同內容催覆；草稿沿用 T2026-0082 內容但改回覆最新一封來信，T2026-0082 可作廢。",
+    "draft": {
+      "to": "dora@mimedia.com.tw",
+      "cc": "doris@mimedia.com.tw, kingblack@mimedia.com.tw, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【IG Reels 合作】羅技 Alto Keys K98S 機械式靜音無線鍵盤｜YY☁️逸筠",
+      "draft_id": "r-7924483035993901684",
+      "replied_to_message_id": "1a2a5fc95cf9ee0c"
+    }
   }
 ]
