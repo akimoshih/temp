@@ -1755,5 +1755,22 @@
       "draft_id": "r-7924483035993901684",
       "replied_to_message_id": "1a2a5fc95cf9ee0c"
     }
+  },
+  {
+    "task_id": "T2026-0086",
+    "type": "報價回信",
+    "thread_id": "1a2a6e3c5dbfe6af",
+    "case": "PlayStation 農曆年抽獎活動社群推廣 × 梅伯",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-24",
+    "note": "EMC 凱曜 Beck 說明品牌為 PlayStation 並索取報價；草稿提供 Reels 50,000、限動靜態 12,000／動態 20,000、投廣授權一週 8,000，並以【請確認】標示 Threads 開題報價、多平台整包優惠、限動形式與梅伯檔期。",
+    "draft": {
+      "to": "beck.wang@emctaipei.com",
+      "cc": "emily.chen@emctaipei.com, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【合作邀約】 知名遊戲機品牌 社群活動推廣_梅伯",
+      "draft_id": "r-789606226946803605",
+      "replied_to_message_id": "1a2a774d194baa9b"
+    }
   }
 ]
