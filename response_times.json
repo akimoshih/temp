@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 349,
+ "sample_size": 355,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 93,
-   "median_min": 352.1,
-   "mean_min": 1779.0,
-   "p90_min": 5747.5,
-   "work_median_min": 326.0,
-   "work_mean_min": 589.9,
-   "within_4h_pct": 36.6,
+   "n": 94,
+   "median_min": 371.9,
+   "mean_min": 1774.5,
+   "p90_min": 5730.6,
+   "work_median_min": 330.4,
+   "work_mean_min": 589.1,
+   "within_4h_pct": 36.2,
    "fastest_min": 5.0,
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 256,
-   "median_min": 1439.1,
-   "mean_min": 2756.1,
-   "p90_min": 6324.0,
-   "work_median_min": 571.2,
-   "work_mean_min": 910.8,
-   "within_4h_pct": 22.3,
-   "fastest_min": 3.2,
+   "n": 261,
+   "median_min": 1426.5,
+   "mean_min": 2711.3,
+   "p90_min": 6309.7,
+   "work_median_min": 562.8,
+   "work_mean_min": 895.2,
+   "within_4h_pct": 23.0,
+   "fastest_min": 2.4,
    "slowest_min": 90403.0
   }
  },
  "overall": {
-  "n": 349,
-  "median_min": 1343.0,
-  "mean_min": 2495.7,
-  "work_median_min": 502.6,
-  "within_4h_pct": 26.1
+  "n": 355,
+  "median_min": 1312.0,
+  "mean_min": 2463.2,
+  "work_median_min": 486.1,
+  "within_4h_pct": 26.5
  },
  "pending": [
   {
@@ -121,11 +121,6 @@
    "inbound_at": "2026-11-24T03:21:27Z"
   },
   {
-   "thread_id": "1a0d28f66f2bb6e1",
-   "case": "Panasonic 空清機 × Andrew（品牌腳本回饋，12/02 前需交腳本調整）",
-   "inbound_at": "2026-11-30T09:55:47Z"
-  },
-  {
    "thread_id": "1a181521a7cab56e",
    "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
    "inbound_at": "2026-12-04T03:18:08Z"
@@ -134,11 +129,6 @@
    "thread_id": "1a1f1fe152a38a2d",
    "case": "德國 Emma 床墊 × YY（對方追問雙 11 完整企劃影片的可行性，待說明 YY 內容規劃）",
    "inbound_at": "2026-12-18T10:44:46Z"
-  },
-  {
-   "thread_id": "1a27e9a7708f5722",
-   "case": "肯德基 CNY 金沙無骨雞腿棒 × Leo＋主委（待確認主委 Threads 花絮是否開放與費用）",
-   "inbound_at": "2026-12-18T10:25:01Z"
   },
   {
    "thread_id": "1a283b4cc270fbb5",
@@ -151,19 +141,14 @@
    "inbound_at": "2026-12-21T11:33:01Z"
   },
   {
-   "thread_id": "1a29d4f7f317e9be",
-   "case": "羅技 Alto Keys K98S × YY（對方追問授權整包價，草稿 T2026-0082 待寄）",
-   "inbound_at": "2026-12-23T03:05:25Z"
-  },
-  {
    "thread_id": "1a2980194073c19f",
    "case": "訊聯 Exo cake 頭皮療程 × 梅伯（草稿 T2026-0083 待寄，需確認互惠與梅伯意願）",
    "inbound_at": "2026-12-23T10:08:28Z"
   },
   {
-   "thread_id": "1a29dd236d9a3b9e",
-   "case": "AsiaKOL 3C 耳夾式耳機 × 梅伯（對焦 NT$90,000 與競品條款，需補影片切角與洞察數據）",
-   "inbound_at": "2026-12-23T11:30:41Z"
+   "thread_id": "1a1a6aaf81374270",
+   "case": "Samsung 電競顯示器 × 梅伯（名象寄來產品簽收單，待梅伯上下簽名回傳）",
+   "inbound_at": "2026-12-24T08:07:38Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "來源：Google 試算表「Video 營收大表」營收大表(Video)-2026 分頁；成員頁用「成員收入」兩欄，總覽頁用「成交價(未稅)」欄（欄位以標題文字定位）",
  "by_member": {
   "rio": [
@@ -180,6 +180,13 @@
     "p": 28000.0
    },
    {
+    "name": "中華電信_母親節_社群推廣合作_Rio",
+    "item": "Reels",
+    "start": "2027-05-02",
+    "o": 0,
+    "p": 105000.0
+   },
+   {
     "name": "UNIQLO PUFFTECH_社群推廣合作_Rio",
     "item": "IG 限動",
     "start": null,
@@ -306,13 +313,6 @@
     "start": "2026-12-30",
     "o": 0,
     "p": 3500.0
-   },
-   {
-    "name": "EOG 無味艙_社群推廣合作_Andrew",
-    "item": "Reels",
-    "start": "2027-01-31",
-    "o": 0,
-    "p": 0.0
    }
   ],
   "ellie": [
@@ -2828,10 +2828,10 @@
    "j": 15000.0
   },
   {
-   "member_raw": "Andrew",
-   "member_key": "andrew",
-   "start": "2027-01-31",
-   "j": 0.0
+   "member_raw": "Rio",
+   "member_key": "rio",
+   "start": "2027-05-02",
+   "j": 155000.0
   },
   {
    "member_raw": "Andrew",
