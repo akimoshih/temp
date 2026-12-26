@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 355,
+ "sample_size": 358,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,22 +16,22 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 261,
-   "median_min": 1426.5,
-   "mean_min": 2711.3,
-   "p90_min": 6309.7,
-   "work_median_min": 562.8,
-   "work_mean_min": 895.2,
-   "within_4h_pct": 23.0,
+   "n": 264,
+   "median_min": 1430.2,
+   "mean_min": 2706.9,
+   "p90_min": 6306.9,
+   "work_median_min": 556.3,
+   "work_mean_min": 891.0,
+   "within_4h_pct": 23.1,
    "fastest_min": 2.4,
    "slowest_min": 90403.0
   }
  },
  "overall": {
-  "n": 355,
-  "median_min": 1312.0,
-  "mean_min": 2463.2,
-  "work_median_min": 486.1,
+  "n": 358,
+  "median_min": 1319.1,
+  "mean_min": 2462.1,
+  "work_median_min": 480.7,
   "within_4h_pct": 26.5
  },
  "pending": [
@@ -127,8 +127,8 @@
   },
   {
    "thread_id": "1a1f1fe152a38a2d",
-   "case": "德國 Emma 床墊 × YY（對方追問雙 11 完整企劃影片的可行性，待說明 YY 內容規劃）",
-   "inbound_at": "2026-12-18T10:44:46Z"
+   "case": "德國 Emma 床墊 × YY（CAPSULE 與客戶確認完整影片呈現方式中，球在對方）",
+   "inbound_at": "2026-12-25T04:00:42Z"
   },
   {
    "thread_id": "1a283b4cc270fbb5",
@@ -139,11 +139,6 @@
    "thread_id": "1a1abcb5b7794841",
    "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
    "inbound_at": "2026-12-21T11:33:01Z"
-  },
-  {
-   "thread_id": "1a2980194073c19f",
-   "case": "訊聯 Exo cake 頭皮療程 × 梅伯（草稿 T2026-0083 待寄，需確認互惠與梅伯意願）",
-   "inbound_at": "2026-12-23T10:08:28Z"
   },
   {
    "thread_id": "1a1a6aaf81374270",

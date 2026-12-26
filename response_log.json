@@ -3392,6 +3392,30 @@
       "inbound_at": "2026-12-24T09:49:27Z",
       "replied_at": "2026-12-25T00:01:00Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a2980194073c19f",
+      "responder": "oliver",
+      "case": "訊聯 Exo cake 頭皮療程 × 梅伯（婉拒暫緩）",
+      "inbound_at": "2026-12-23T10:08:28Z",
+      "replied_at": "2026-12-25T07:21:40Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1f1fe152a38a2d",
+      "responder": "oliver",
+      "case": "德國 Emma 床墊 × YY（2027 年度合作洽談）",
+      "inbound_at": "2026-12-18T08:10:17Z",
+      "replied_at": "2026-12-18T10:29:24Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1f1fe152a38a2d",
+      "responder": "oliver",
+      "case": "德國 Emma 床墊 × YY（說明完整企劃影片規劃）",
+      "inbound_at": "2026-12-18T10:44:46Z",
+      "replied_at": "2026-12-21T07:33:35Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3487,8 +3511,8 @@
     },
     {
       "thread_id": "1a1f1fe152a38a2d",
-      "case": "德國 Emma 床墊 × YY（對方追問雙 11 完整企劃影片的可行性，待說明 YY 內容規劃）",
-      "inbound_at": "2026-12-18T10:44:46Z"
+      "case": "德國 Emma 床墊 × YY（CAPSULE 與客戶確認完整影片呈現方式中，球在對方）",
+      "inbound_at": "2026-12-25T04:00:42Z"
     },
     {
       "thread_id": "1a283b4cc270fbb5",
@@ -3499,11 +3523,6 @@
       "thread_id": "1a1abcb5b7794841",
       "case": "中華電信行動 母親節推廣 × Rio（客戶確認成案 NT$155,000，待確認雙簽合約與報價單）",
       "inbound_at": "2026-12-21T11:33:01Z"
-    },
-    {
-      "thread_id": "1a2980194073c19f",
-      "case": "訊聯 Exo cake 頭皮療程 × 梅伯（草稿 T2026-0083 待寄，需確認互惠與梅伯意願）",
-      "inbound_at": "2026-12-23T10:08:28Z"
     },
     {
       "thread_id": "1a1a6aaf81374270",
