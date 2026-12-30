@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 358,
+ "sample_size": 363,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
@@ -16,23 +16,23 @@
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 264,
-   "median_min": 1430.2,
-   "mean_min": 2706.9,
-   "p90_min": 6306.9,
-   "work_median_min": 556.3,
-   "work_mean_min": 891.0,
-   "within_4h_pct": 23.1,
+   "n": 269,
+   "median_min": 1404.0,
+   "mean_min": 2682.5,
+   "p90_min": 6302.4,
+   "work_median_min": 545.9,
+   "work_mean_min": 882.5,
+   "within_4h_pct": 23.8,
    "fastest_min": 2.4,
    "slowest_min": 90403.0
   }
  },
  "overall": {
-  "n": 358,
-  "median_min": 1319.1,
-  "mean_min": 2462.1,
-  "work_median_min": 480.7,
-  "within_4h_pct": 26.5
+  "n": 363,
+  "median_min": 1307.1,
+  "mean_min": 2447.4,
+  "work_median_min": 472.0,
+  "within_4h_pct": 27.0
  },
  "pending": [
   {
@@ -141,9 +141,19 @@
    "inbound_at": "2026-12-21T11:33:01Z"
   },
   {
-   "thread_id": "1a1a6aaf81374270",
-   "case": "Samsung 電競顯示器 × 梅伯（名象寄來產品簽收單，待梅伯上下簽名回傳）",
-   "inbound_at": "2026-12-24T08:07:38Z"
+   "thread_id": "1a2bf87f3f7bfc9a",
+   "case": "屈臣氏 Watsons × HYROX × 主委、Rio",
+   "inbound_at": "2026-12-29T06:54:12Z"
+  },
+  {
+   "thread_id": "1a2c074981363cd3",
+   "case": "DCDC 生髮診所 × 梅伯",
+   "inbound_at": "2026-12-29T08:20:56Z"
+  },
+  {
+   "thread_id": "1a27e9a7708f5722",
+   "case": "肯德基 CNY 金沙無骨雞腿棒 × 主委、Leo",
+   "inbound_at": "2026-12-29T06:35:40Z"
   }
  ]
 }

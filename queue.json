@@ -1772,5 +1772,56 @@
       "draft_id": "r-789606226946803605",
       "replied_to_message_id": "1a2a774d194baa9b"
     }
+  },
+  {
+    "task_id": "T2026-0087",
+    "type": "報價回信",
+    "thread_id": "1a2a6e3c5dbfe6af",
+    "case": "PlayStation 農曆年抽獎活動社群推廣 × 梅伯（動態限動報價）",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-28",
+    "note": "EMC Beck 追問動態限動（需過稿、附連結）報價；草稿依價目表提供 IG 限動（動態）20,000，並以【請確認】標示是否沿用彼得先前高於價目表的靜態 15,000 基準調整。",
+    "draft": {
+      "to": "beck.wang@emctaipei.com",
+      "cc": "emily.chen@emctaipei.com, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【合作邀約】 知名遊戲機品牌 社群活動推廣_梅伯",
+      "draft_id": "r-6197823488512364756",
+      "replied_to_message_id": "1a2bc28c8f7ea1c0"
+    }
+  },
+  {
+    "task_id": "T2026-0088",
+    "type": "報價回信",
+    "thread_id": "1a2bca498f09d335",
+    "case": "茶樹莊園 洗衣槽清潔錠品牌宣傳 × Rio、Andrew、至晟",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-29",
+    "note": "奇異之旅 Irene 確認希望 binlin1305 主發、協作 andrew_fc0306，並請提供僅由 andrew 發布的報價。草稿依價目表提供 Andrew 單人 Reels 50,000、三人限動（靜態 Rio 35,000／Andrew 12,000／至晟 45,000，動態另列）、Meta 授權兩週內 Rio 25,000／Andrew 8,000；以【請確認】標示 binlin1305 對應成員與其報價、雙帳號協作加價、共同出演但不發布的出演費、限動動靜態認定。上線檔期 2027/4-5，尚待成員檔期確認。",
+    "draft": {
+      "to": "irene.lin@journeys.com.tw",
+      "cc": "vivian@journeys.com.tw, ann.feng@journeys.com.tw, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【茶樹莊園 洗衣槽清潔錠】品牌宣傳合作邀約_Rio、Andrew、至晟",
+      "draft_id": "r-6341365014717578668",
+      "replied_to_message_id": "1a2bf191b6d889c1"
+    }
+  },
+  {
+    "task_id": "T2026-0089",
+    "type": "報價回信",
+    "thread_id": "1a2a6e3c5dbfe6af",
+    "case": "PlayStation 農曆年抽獎活動社群推廣 × 梅伯（整包含動態限動）",
+    "assignee": "oliver",
+    "status": "草稿已建立",
+    "created": "2026-12-29",
+    "note": "EMC Beck 12/29 詢問把動態限動套進整包優惠後是否為 85,000。草稿列出整包 Reels 55,000＋動態限動 20,000＋Threads 開題 10,000＋投廣授權一週 4,500，並以【請確認】標示是否沿用原本 -4,500 的折抵基準、總價 85,000 (net)。",
+    "draft": {
+      "to": "beck.wang@emctaipei.com",
+      "cc": "emily.chen@emctaipei.com, akimo@dcard.cc, jasmine.wang@dcard.cc",
+      "subject": "Re: 【合作邀約】 知名遊戲機品牌 社群活動推廣_梅伯",
+      "draft_id": "r-460902228182461790",
+      "replied_to_message_id": "1a2bf76bb3a34763"
+    }
   }
 ]
