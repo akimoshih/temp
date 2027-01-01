@@ -3456,6 +3456,38 @@
       "inbound_at": "2026-12-29T01:42:26Z",
       "replied_at": "2026-12-29T04:09:21Z",
       "confident": true
+    },
+    {
+      "thread_id": "1a2c1970330515ae",
+      "responder": "oliver",
+      "case": "Partipost 2027 農曆新年海外體驗行程 × 梅伯",
+      "inbound_at": "2026-12-30T02:17:07Z",
+      "replied_at": "2026-12-30T05:23:49Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2c4e836e2b64d7",
+      "responder": "jasmine",
+      "case": "奇多草莓米球 Threads 留言互動 × 主委",
+      "inbound_at": "2026-12-30T03:04:25Z",
+      "replied_at": "2026-12-30T03:36:56Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a1f1fe152a38a2d",
+      "responder": "oliver",
+      "case": "德國 Emma 床墊 × YY",
+      "inbound_at": "2026-12-30T03:31:21Z",
+      "replied_at": "2026-12-30T05:25:48Z",
+      "confident": true
+    },
+    {
+      "thread_id": "1a2c56f082f72f26",
+      "responder": "oliver",
+      "case": "木棉花《藥師少女的獨語》特映會 × YY",
+      "inbound_at": "2026-12-31T08:55:28Z",
+      "replied_at": "2026-12-31T09:04:20Z",
+      "confident": true
     }
   ],
   "pending": [
@@ -3548,11 +3580,6 @@
       "thread_id": "1a181521a7cab56e",
       "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
       "inbound_at": "2026-12-04T03:18:08Z"
-    },
-    {
-      "thread_id": "1a1f1fe152a38a2d",
-      "case": "德國 Emma 床墊 × YY（CAPSULE 與客戶確認完整影片呈現方式中，球在對方）",
-      "inbound_at": "2026-12-25T04:00:42Z"
     },
     {
       "thread_id": "1a283b4cc270fbb5",

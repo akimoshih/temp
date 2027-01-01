@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "note": "回信速度統計。raw=實際經過時間；work=只計台北週一～五 09:00–19:00 的上班時間。資料為 Gmail 觀測樣本，時間戳為 T00:00:00Z 的訊息（日期截斷假影）已排除。",
- "sample_size": 363,
+ "sample_size": 367,
  "excluded_low_confidence": 69,
  "by_person": {
   "jasmine": {
-   "n": 94,
-   "median_min": 371.9,
-   "mean_min": 1774.5,
-   "p90_min": 5730.6,
-   "work_median_min": 330.4,
-   "work_mean_min": 589.1,
-   "within_4h_pct": 36.2,
+   "n": 95,
+   "median_min": 352.1,
+   "mean_min": 1756.1,
+   "p90_min": 5713.7,
+   "work_median_min": 326.0,
+   "work_mean_min": 583.2,
+   "within_4h_pct": 36.8,
    "fastest_min": 5.0,
    "slowest_min": 10993.0
   },
   "oliver": {
-   "n": 269,
-   "median_min": 1404.0,
-   "mean_min": 2682.5,
-   "p90_min": 6302.4,
-   "work_median_min": 545.9,
-   "work_mean_min": 882.5,
-   "within_4h_pct": 23.8,
+   "n": 272,
+   "median_min": 1400.1,
+   "mean_min": 2654.1,
+   "p90_min": 6283.1,
+   "work_median_min": 542.7,
+   "work_mean_min": 873.9,
+   "within_4h_pct": 24.6,
    "fastest_min": 2.4,
    "slowest_min": 90403.0
   }
  },
  "overall": {
-  "n": 363,
-  "median_min": 1307.1,
-  "mean_min": 2447.4,
-  "work_median_min": 472.0,
-  "within_4h_pct": 27.0
+  "n": 367,
+  "median_min": 1287.3,
+  "mean_min": 2421.6,
+  "work_median_min": 466.5,
+  "within_4h_pct": 27.8
  },
  "pending": [
   {
@@ -124,11 +124,6 @@
    "thread_id": "1a181521a7cab56e",
    "case": "Suntory VARON × Leo（FB 貼文導購連結／hashtag 需更正、Meta 廣告主申請待通過）",
    "inbound_at": "2026-12-04T03:18:08Z"
-  },
-  {
-   "thread_id": "1a1f1fe152a38a2d",
-   "case": "德國 Emma 床墊 × YY（CAPSULE 與客戶確認完整影片呈現方式中，球在對方）",
-   "inbound_at": "2026-12-25T04:00:42Z"
   },
   {
    "thread_id": "1a283b4cc270fbb5",
